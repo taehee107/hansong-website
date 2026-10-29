@@ -22,16 +22,16 @@ Product names use the format "SYNELA <CODE>". pH and solid content are as listed
 
 Fully cationic deepening agent system for deep, tone-controlled black on polyester (Middle East abaya; India / Southeast Asia fabrics). Formal Black 2-step: acrylic tone build (A611 / A621 / A622), then silicone deepening (B810 for light weight ≤ 200 g/m², B820 for heavy weight ≥ 300 g/m²). Jet Black 1-step: C710. Do not mix with anionic auxiliaries.
 
-- SYNELA BLD-A611: Bluish Black — Blue-toned deep black. pH 5–6, solid 19–21%.
-- SYNELA BLD-A621: Reddish Black — Red-toned deep black. pH 5–6, solid 19–21%.
-- SYNELA BLD-A622: Reddish Black (redder) — More reddish than A621. pH 5–6, solid 19–21%.
-- SYNELA BLD-B810: Deep-Black Softener · Light Weight — Slip and smooth hand, light fabrics · Middle East abaya. pH 5–6, solid 29–31%.
-- SYNELA BLD-B820: Deep-Black Softener · Heavy Weight — Inner softness and drape, heavy fabrics · India / Southeast Asia. pH 5–6, solid 29–31%.
-- SYNELA BLD-C710: Jet-Black Deepening Agent — Depth lift and soft hand over dyed black · India / Southeast Asia. pH 5–6, solid 24–26%.
+- SYNELA BLD-A611: Bluish Black — Blue-toned deep black. pH 4–6, solid 19–21%.
+- SYNELA BLD-A621: Reddish Black — Red-toned deep black. pH 4–6, solid 19–21%.
+- SYNELA BLD-A622: Reddish Black (redder) — More reddish than A621. pH 4–6, solid 19–21%.
+- SYNELA BLD-B810: Deep-Black Softener · Light Weight — Slip and smooth hand, light fabrics · Middle East abaya. pH 4–6, solid 29–31%.
+- SYNELA BLD-B820: Deep-Black Softener · Heavy Weight — Inner softness and drape, heavy fabrics · India / Southeast Asia. pH 4–6, solid 29–31%.
+- SYNELA BLD-C710: Jet-Black Deepening Agent — Depth lift and soft hand over dyed black · India / Southeast Asia. pH 4–6, solid 24–26%.
 
 ### Antistatic agent
 
-- SYNELA AST-300: Antistatic Agent — Cationic antistatic finish for polyester · same-bath use with the BLD series. pH 3.5–4.5, solid 14–16%.
+- SYNELA ATS-300: Antistatic Agent — Cationic antistatic finish for polyester · same-bath use with the BLD series. pH 3.5–4.5, solid 14–16%.
 
 ### Thobe softener
 
