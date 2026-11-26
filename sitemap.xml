@@ -3,14 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hsid.kr/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://hsid.kr/images/og-image.png</image:loc>
+      <image:title>SYNELA polyester black deepening agent — Formal Black and Jet Black</image:title>
     </image:image>
     <image:image>
       <image:loc>https://hsid.kr/images/logo.png</image:loc>
+      <image:title>HANSONG INDUSTRY — SYNELA textile finishing agents</image:title>
     </image:image>
   </url>
 </urlset>
