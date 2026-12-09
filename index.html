@@ -636,6 +636,27 @@
       gap: 48px;
     }
 
+    /* —— BLD process list —— */
+    .bld-proc, .bld-steps { list-style: none; margin: 0; padding: 0; }
+    .bld-proc { font-size: 14px; line-height: 1.65; }
+    .bld-proc > li { position: relative; padding-left: 16px; }
+    .bld-proc > li + li { margin-top: 12px; }
+    .bld-proc > li::before {
+      content: ""; position: absolute; left: 0; top: 0.62em;
+      width: 5px; height: 5px; border-radius: 50%; background: var(--ink);
+    }
+    .bld-proc-name { display: block; font-weight: 600; color: var(--ink); }
+    .bld-steps { margin-top: 4px; }
+    .bld-steps li {
+      display: grid; grid-template-columns: 52px 1fr; column-gap: 6px;
+      padding: 2px 0 2px 12px; position: relative;
+    }
+    .bld-steps li::before {
+      content: ""; position: absolute; left: 0; top: 0.85em;
+      width: 6px; height: 1px; background: var(--muted);
+    }
+    .bld-step { font-weight: 600; color: var(--ink); white-space: nowrap; }
+
     /* —— Spec tables —— */
     table.spec { width: 100%; border-collapse: collapse; font-size: 14px; }
     table.spec th {
@@ -920,7 +941,16 @@
         <div class="grid2" style="margin-bottom: 56px;">
           <div>
             <h3 style="font-size: 22px; line-height: 1.2; margin-bottom: 12px;">Polyester deepening agent — BLD series</h3>
-            <p style="font-size: 14px; line-height: 1.7; margin-bottom: 14px;" class="muted">A fully cationic deepening agent system for deep, tone-controlled black on polyester — for Middle East abaya and India / Southeast Asia fabrics. Two process lines: Formal Black (2-step) — step 1: tone build + deepening with BLD-60B / 60N / 60R; step 2: deepening and softening with BLD-800. Jet Black (1-step): a jet black deepening and softening agent — the customer mixes one BLD-60B / 60N / 60R product with BLD-800 in a single bath.</p>
+            <p style="font-size: 14px; line-height: 1.7; margin-bottom: 16px;" class="muted">A fully cationic deepening agent system for deep, tone-controlled black on polyester — for Middle East abaya and India / Southeast Asia fabrics. The preferred direction of black (bluish, neutral or reddish tone) differs by region and customer, which is why the first-step product comes in three versions: BLD-60B, BLD-60N and BLD-60R.</p>
+            <ul class="bld-proc">
+              <li><span class="bld-proc-name">Jet Black (1-step)</span><span class="muted">Jet black deepening and softening agent — the customer mixes one BLD-60B / 60N / 60R with BLD-800 in a single bath.</span></li>
+              <li><span class="bld-proc-name">Formal Black (2-step)</span>
+                <ul class="bld-steps">
+                  <li><span class="bld-step">Step 1</span><span class="muted">Tone build + deepening — BLD-60B / 60N / 60R</span></li>
+                  <li><span class="bld-step">Step 2</span><span class="muted">Deepening and softening — BLD-800</span></li>
+                </ul>
+              </li>
+            </ul>
           </div>
           <div>
             <div class="sublabel" style="margin-top: 0;">Step 1 · Acrylic emulsion — tone build</div>
