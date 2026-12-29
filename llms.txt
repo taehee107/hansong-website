@@ -22,22 +22,22 @@ Product names use the format "SYNELA <CODE>". pH and solid content are as listed
 
 Fully cationic polyester black deepening agent system for deep, tone-controlled black on polyester (Formal Black on Middle East abaya fabric; Formal Black or Jet Black on India / Southeast Asia fabrics). The preferred direction of black (bluish, neutral or reddish tone) differs by region and customer, which is why the first-step product comes in three versions: BLD-60B, BLD-60N and BLD-60R.
 
-- Jet Black (1-step): jet black deepening and softening agent — the customer mixes one BLD-60B / BLD-60N / BLD-60R product with BLD-800 in a single bath (mixed by the customer at the point of use, not premixed, for stability).
+- Jet Black (1-step): jet black deepening and softening agent — the customer mixes one BLD-60B / BLD-60N / BLD-60R product with BLD-810 in a single bath (mixed by the customer at the point of use, not premixed, for stability).
 - Formal Black (2-step):
   - Step 1: tone build + deepening — BLD-60B (bluish) / BLD-60N (neutral) / BLD-60R (reddish)
-  - Step 2: deepening and softening — BLD-800 (all fabric weights)
+  - Step 2: deepening and softening — BLD-810 (all fabric weights)
 
 BLD-700 is a separate silicone deepening agent for polyester. Do not mix with anionic auxiliaries.
 
 - SYNELA BLD-60B: Bluish Black — Blue-toned deep black acrylic for Formal Black tone build + deepening. pH 4–6, solid 19–21%.
 - SYNELA BLD-60N: Neutral Black — Neutral (middle-tone) deep black acrylic for Formal Black tone build + deepening. pH 4–6, solid 19–21%.
 - SYNELA BLD-60R: Reddish Black — Red-toned deep black acrylic for Formal Black tone build + deepening. pH 4–6, solid 19–21%.
-- SYNELA BLD-800: Deep-Black Softener — Formal Black silicone deepening and softening, with softness, resilience, smooth hand and extra depth of shade, for all fabric weights. pH 4–6, solid 29–31%.
+- SYNELA BLD-810: Deep-Black Softener — Formal Black silicone deepening and softening, with softness, resilience, smooth hand and extra depth of shade, for all fabric weights. pH 4–6, solid 29–31%.
 - SYNELA BLD-700: Jet-Black Deepening Agent — silicone deepening agent for dyed black polyester, India / Southeast Asia. pH 4–6, solid 24–26%.
 
 ### Antistatic agent
 
-- SYNELA ATS-300: Antistatic Agent — Cationic antistatic finish for polyester · same-bath use with the BLD series. pH 3.5–4.5, solid 14–16%.
+- SYNELA AST-300: Antistatic Agent — Nonionic water-based antistatic finish for polyester · same-bath use with the BLD series. pH 5.0–7.0, solid 14–16%.
 
 ### Thobe softener
 
