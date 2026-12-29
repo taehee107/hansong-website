@@ -12,3 +12,8 @@ http://hsid.kr/*                          https://hsid.kr/:splat    301!
 # 3) (Optional) If you also have www.hsid.kr, force to non-www
 http://www.hsid.kr/*                      https://hsid.kr/:splat    301!
 https://www.hsid.kr/*                     https://hsid.kr/:splat    301!
+
+# 4) Canonical trailing-slash URLs for category pages
+/printing                                 /printing/                301
+/finishing                                /finishing/               301
+/deepening-agent                          /deepening-agent/         301

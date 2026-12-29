@@ -1,0 +1,6 @@
+# Static site: homepage + category folders with index.html
+[build]
+  publish = "."
+
+# Pretty URLs are on by default on Netlify ( /printing → /printing/ ).
+# Explicit trailing-slash redirects also live in _redirects.
